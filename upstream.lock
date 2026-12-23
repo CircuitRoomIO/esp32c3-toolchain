@@ -1,0 +1,13 @@
+esp.tgz 781d255ed43d25341c14ee420b4c8ee2d0d80e7c4a7a2287e4abdbd0567e568b https://github.com/espressif/esp-emulator/releases/download/v1.6.0/esp-emu-1.6.0-wasm.tar.gz
+rom.tgz caa463d3cbef2430a5a35847c1d9f2f152403b17a802050927ff60c8da54fe46 https://github.com/espressif/esp-rom-elfs/releases/download/20260528/esp-rom-elfs-20260528.tar.gz
+rom-main.tgz e3a98a425e7f05a96ce4600392f72eced8647756b1e6b800fede1d89535c5605 https://codeload.github.com/espressif/esp-rom-elfs/tar.gz/37b4a88f50e151f1b9e0d6c5409471035ea0ea37
+arduino.tgz 6a00aa29d73ea122665128f1301dc3167efcb5c7c6ef22279ff85aa5dd4616df https://codeload.github.com/espressif/arduino-esp32/tar.gz/refs/tags/3.3.13
+idf.tgz 823ccb8f7c3c28db22365ce3ebf9d8d77dc221a293f333ffa4e807494fa77a8c https://codeload.github.com/espressif/esp-idf/tar.gz/a45de8ccca1
+coex.tgz 873709356a6e78cf3011cfaaef245e9bcb329dafb7f1cf849e7795443cccd147 https://codeload.github.com/espressif/esp-coex-lib/tar.gz/fa152b3b6b2e3c5e3a57e55fcf4b005a4e28cef9
+mbedtls.tgz 1b3c8ee0d78a6b0b492d1e0732ae11a7451180e010ed4109b5f4f299c6c210a3 https://codeload.github.com/espressif/mbedtls/tar.gz/2b96dd8eebe880f304c69976b3c2fa0c5100cbb6
+diag.tgz 98ecc703c7de5587348690ce39f8e8b987ae83ef7c9283b800d929beb408ec7a https://codeload.github.com/espressif/esp-insights/tar.gz/e27601045e900786333a6c23ebfaf8b18925fa24
+tlsf.tgz a9dcb699a671b496bfb6a457bf750de25186a6a412f0602c6182ba67f248b536 https://codeload.github.com/espressif/tlsf/tar.gz/2867f6883a12920b1969ff9624c0ab0e4185c2ce
+lwip.tgz a7db02542a98b796d251645beb3c739289b543edf32468db3d0618b10f0a84f3 https://codeload.github.com/espressif/esp-lwip/tar.gz/c6f2f878e7b0f86033214b85547d579be43351e3
+gcc14.tgz da32b7aa80f05f8672f1e8d2401f644bad944e9196c1699048dc3f86cb4ad50a https://codeload.github.com/espressif/gcc/tar.gz/refs/tags/esp-14.4.0_20261030
+newlib.tgz 7d9dd933d85863f9da6251e19140a39e9bacee4d349a1ecfdc7e8b118c15bd57 https://codeload.github.com/espressif/newlib-esp32/tar.gz/refs/tags/esp-4.3.0_20261030
+ctng.tgz 7249aba89f66b618255e019d247be2f8c0a5e0a73ce1da096a164f3f972e7518 https://codeload.github.com/espressif/crosstool-NG/tar.gz/refs/tags/esp-14.4.0_20261030

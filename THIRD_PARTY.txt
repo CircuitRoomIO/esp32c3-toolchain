@@ -1,0 +1,79 @@
+CircuitRoom ESP32-C3 Toolchain | Third-party software
+
+Copyright 2026 CircuitRoom contributors. Original toolchain code is licensed
+under GPL-3.0-or-later. See LICENSE.txt. This permission applies to the
+independent build scripts, test fixtures and browser workers.
+
+Keep the accompanying license texts, attributions and source archives with
+this version. Full upstream URLs and SHA-256 values are in upstream.lock and
+tools/avr-toolchain/sources.lock inside sources.tar. Original copyright and
+license notices in the supplied files apply. The software has no warranty.
+
+Browser compiler
+GNU GCC 15.2.0 (cc1plus), GNU Binutils 2.45 (as, ld), GMP 6.3.0, MPFR 4.2.1
+and MPC 1.3.1 are built from the unmodified GNU archives. The tools use GPLv3
+or later with the applicable library terms in notices/compiler/. CircuitRoom
+cross-compiles the tools for WebAssembly, selects RISC-V and adds an ES module
+export to each generated JavaScript loader. See the included build scripts.
+Emscripten 4.0.22, its system libraries and zlib 1.3.1 carry their own terms
+including MIT, LLVM exceptions and zlib. See compiler/emscripten and compiler/zlib.
+
+Target SDK
+Arduino-ESP32 3.3.13, Arduino Team and Espressif Systems. The core includes
+LGPL-2.1-or-later, Apache-2.0 and individually licensed files. See arduino/
+and README.txt for the corresponding sources and replacement instructions.
+You may modify the library and reverse engineer for debugging such changes.
+Espressif's release supplies core_version.h. CircuitRoom selects headers, trims
+archives to this profile, removes debug information and builds the flash prefix.
+The original object code is not part of the editor. Each sketch is linked locally.
+
+ESP-IDF v5.5.6-436-ga45de8ccca1 and bootloader, Copyright 2015-2023 Espressif
+Systems and contributors. See idf/LICENSE and idf/docs/en/COPYRIGHT.rst for
+Apache-2.0 and included third-party terms, including ROM acknowledgements.
+The SDK uses FreeRTOS (MIT), Newlib, lwIP, TLSF, Mbed TLS, ESP Diagnostics
+1.3.4 and Espressif coexistence code. See idf/components, target/newlib, lwip,
+tlsf, mbedtls, diag and coex. The coexistence archive is filtered and stripped
+from the official ESP32-C3 binary at fa152b3b6b2e3c5e3a57e55fcf4b005a4e28cef9.
+Target GCC 14.4.0 libraries and headers are from Espressif's 20261030 toolchain.
+See target/gcc including COPYING.RUNTIME where applicable. These permissions
+are separate from the license of the WebAssembly compiler. Full target GCC,
+Newlib and crosstool-NG sources are in upstream/. See the individual files
+for their terms. The SDK inventory records every object, including duplicates.
+
+Emulation
+ESP-EMU 1.6.0, Espressif Systems. Unmodified esp_emu.js and esp_emu_bg.wasm
+from the packaged browser distribution. See esp/www/pkg/LICENSE (Apache-2.0),
+package.json and README.md. Only the C3 is selected. Embedded ROMs are
+Copyright 2015-2022 Espressif Systems (Shanghai) Co. Ltd. and their respective
+third-party owners. See rom-main/README.md, rom-main/LICENSE, roms.json and
+idf/docs/en/COPYRIGHT.rst. The comparison with Espressif's 20260528 release
+distinguishes identical ELF files from matching initialized sections.
+
+BSD 3-Clause notices for TLSF and the BSD-licensed ROM USB components
+Copyright (c) 2006-2016 Matthew Conte
+Copyright (c) 2006 Bertrik Sikken
+Copyright (c) 2016, 2017, 2018 Intel Corporation
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors
+   may be used to endorse or promote products derived from this software without
+   specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES,
+LOSS OF USE, DATA, OR PROFITS, OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
